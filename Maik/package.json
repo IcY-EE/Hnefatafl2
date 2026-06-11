@@ -1,0 +1,17 @@
+{
+  "name": "hnefatafl-game",
+  "version": "1.0.0",
+  "description": "Hnefatafl lauamäng TypeScriptis",
+  "main": "dist/app.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "npx http-server"
+  },
+  "keywords": ["hnefatafl", "game", "typescript"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
